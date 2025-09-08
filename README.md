@@ -1,6 +1,6 @@
 # 🚦 Traffic Sign Recognition App
 
-A powerful Flutter mobile application that leverages machine learning to identify and classify traffic signs in real-time. Built with a clean, intuitive interface and seamless camera integration for accurate traffic sign detection on-the-go.
+A powerful Flutter mobile application that leverages Deep learning to identify and classify traffic signs in real-time. Built with a clean, intuitive interface and seamless camera integration for accurate traffic sign detection on-the-go.
 
 ## 🌟 Features
 
